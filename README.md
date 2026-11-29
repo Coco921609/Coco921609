@@ -43,7 +43,7 @@
 ## 🏆 Vue d'ensemble du profil GitHub
 
 <!-- PROFILE_OVERVIEW:START -->
-![Projets Publics](https://img.shields.io/badge/Projets_Publics-6_Projets-0175C2?style=for-the-badge&logo=github&logoColor=white) ![Commits](https://img.shields.io/badge/Commits-168_Commits-3DDC84?style=for-the-badge&logo=git&logoColor=white)
+![Projets Publics](https://img.shields.io/badge/Projets_Publics-6_Projets-0175C2?style=for-the-badge&logo=github&logoColor=white) ![Commits](https://img.shields.io/badge/Commits-177_Commits-3DDC84?style=for-the-badge&logo=git&logoColor=white)
 <!-- PROFILE_OVERVIEW:END -->
 
 ![Série de contributions](https://streak-stats.demolab.com?user=Coco921609&theme=tokyonight&hide_border=true)
@@ -57,6 +57,8 @@
 <!-- PROJECTS:START -->
 _Liste générée automatiquement à partir de tes dépôts publics._
 
+- **[pr-servant](https://github.com/Coco921609/pr-servant)** — application de gestion et d’interaction de la formation des serviteurs.  
+  - Langage principal : Dart · Dernier push : 2026-11-29
 - **[Egypte](https://github.com/Coco921609/Egypte)** — Voyagez en Égypte en toute sérénité. Égypte est l'application indispensable pour simplifier votre séjour.  
   - Langage principal : Dart · Dernier push : 2026-11-26
 - **[france](https://github.com/Coco921609/france)** — Redécouvrez la France, un secret à la fois  
@@ -67,6 +69,4 @@ _Liste générée automatiquement à partir de tes dépôts publics._
   - Langage principal : Dart · Dernier push : 2026-11-26
 - **[vera_italia](https://github.com/Coco921609/vera_italia)** — Sortez des circuits classiques. Votre compagnon de route pour débusquer les endroits les plus authentiques et magnifiques de l'Italie méconnue.  
   - Langage principal : Dart · Dernier push : 2026-11-26
-- **[pr-servant](https://github.com/Coco921609/pr-servant)** — application de gestion et d’interaction de la formation des serviteurs.  
-  - Langage principal : Dart · Dernier push : 2026-11-19
 <!-- PROJECTS:END -->
