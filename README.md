@@ -28,9 +28,9 @@
 <!-- LANGUAGE_STATS:START -->
 | Langage | Part Moyenne (%) | Progression Visuelle |
 | :--- | :---: | :--- |
-| 🩵 **Dart** | **89.76%** | ![Dart](https://geps.dev/progress/90) |
+| 🩵 **Dart** | **89.77%** | ![Dart](https://geps.dev/progress/90) |
 | 🟠 **HTML** | **3.83%** | ![HTML](https://geps.dev/progress/4) |
-| 🩷 **C++** | **3.31%** | ![C++](https://geps.dev/progress/3) |
+| 🩷 **C++** | **3.30%** | ![C++](https://geps.dev/progress/3) |
 | 🔴 **CMake** | **2.56%** | ![CMake](https://geps.dev/progress/3) |
 | 🧡 **Swift** | **0.32%** | ![Swift](https://geps.dev/progress/1) |
 | 🔘 **C** | **0.19%** | ![C](https://geps.dev/progress/1) |
@@ -43,7 +43,7 @@
 ## 🏆 Vue d'ensemble du profil GitHub
 
 <!-- PROFILE_OVERVIEW:START -->
-![Projets Publics](https://img.shields.io/badge/Projets_Publics-6_Projets-0175C2?style=for-the-badge&logo=github&logoColor=white) ![Commits](https://img.shields.io/badge/Commits-177_Commits-3DDC84?style=for-the-badge&logo=git&logoColor=white)
+![Projets Publics](https://img.shields.io/badge/Projets_Publics-6_Projets-0175C2?style=for-the-badge&logo=github&logoColor=white) ![Commits](https://img.shields.io/badge/Commits-191_Commits-3DDC84?style=for-the-badge&logo=git&logoColor=white)
 <!-- PROFILE_OVERVIEW:END -->
 
 ![Série de contributions](https://streak-stats.demolab.com?user=Coco921609&theme=tokyonight&hide_border=true)
