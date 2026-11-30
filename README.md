@@ -28,10 +28,10 @@
 <!-- LANGUAGE_STATS:START -->
 | Langage | Part Moyenne (%) | Progression Visuelle |
 | :--- | :---: | :--- |
-| 🩵 **Dart** | **89.77%** | ![Dart](https://geps.dev/progress/90) |
-| 🟠 **HTML** | **3.83%** | ![HTML](https://geps.dev/progress/4) |
-| 🩷 **C++** | **3.30%** | ![C++](https://geps.dev/progress/3) |
-| 🔴 **CMake** | **2.56%** | ![CMake](https://geps.dev/progress/3) |
+| 🩵 **Dart** | **89.97%** | ![Dart](https://geps.dev/progress/90) |
+| 🟠 **HTML** | **3.68%** | ![HTML](https://geps.dev/progress/4) |
+| 🩷 **C++** | **3.28%** | ![C++](https://geps.dev/progress/3) |
+| 🔴 **CMake** | **2.54%** | ![CMake](https://geps.dev/progress/3) |
 | 🧡 **Swift** | **0.32%** | ![Swift](https://geps.dev/progress/1) |
 | 🔘 **C** | **0.19%** | ![C](https://geps.dev/progress/1) |
 | 🟣 **Kotlin** | **0.02%** | ![Kotlin](https://geps.dev/progress/1) |
@@ -43,7 +43,7 @@
 ## 🏆 Vue d'ensemble du profil GitHub
 
 <!-- PROFILE_OVERVIEW:START -->
-![Projets Publics](https://img.shields.io/badge/Projets_Publics-6_Projets-0175C2?style=for-the-badge&logo=github&logoColor=white) ![Commits](https://img.shields.io/badge/Commits-191_Commits-3DDC84?style=for-the-badge&logo=git&logoColor=white)
+![Projets Publics](https://img.shields.io/badge/Projets_Publics-6_Projets-0175C2?style=for-the-badge&logo=github&logoColor=white) ![Commits](https://img.shields.io/badge/Commits-193_Commits-3DDC84?style=for-the-badge&logo=git&logoColor=white)
 <!-- PROFILE_OVERVIEW:END -->
 
 ![Série de contributions](https://streak-stats.demolab.com?user=Coco921609&theme=tokyonight&hide_border=true)
@@ -57,11 +57,11 @@
 <!-- PROJECTS:START -->
 _Liste générée automatiquement à partir de tes dépôts publics._
 
+- **[france](https://github.com/Coco921609/france)** — Redécouvrez la France, un secret à la fois  
+  - Langage principal : Dart · Dernier push : 2026-11-30
 - **[pr-servant](https://github.com/Coco921609/pr-servant)** — application de gestion et d’interaction de la formation des serviteurs.  
   - Langage principal : Dart · Dernier push : 2026-11-29
 - **[Egypte](https://github.com/Coco921609/Egypte)** — Voyagez en Égypte en toute sérénité. Égypte est l'application indispensable pour simplifier votre séjour.  
-  - Langage principal : Dart · Dernier push : 2026-11-26
-- **[france](https://github.com/Coco921609/france)** — Redécouvrez la France, un secret à la fois  
   - Langage principal : Dart · Dernier push : 2026-11-26
 - **[Belgique](https://github.com/Coco921609/Belgique)** — La Belgique est une destination de voyage idéale, riche en diversité malgré sa petite taille.  
   - Langage principal : Dart · Dernier push : 2026-11-26
