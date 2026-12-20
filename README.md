@@ -43,7 +43,7 @@
 ## 🏆 Vue d'ensemble du profil GitHub
 
 <!-- PROFILE_OVERVIEW:START -->
-![Projets Publics](https://img.shields.io/badge/Projets_Publics-6_Projets-0175C2?style=for-the-badge&logo=github&logoColor=white) ![Commits](https://img.shields.io/badge/Commits-206_Commits-3DDC84?style=for-the-badge&logo=git&logoColor=white)
+![Projets Publics](https://img.shields.io/badge/Projets_Publics-6_Projets-0175C2?style=for-the-badge&logo=github&logoColor=white) ![Commits](https://img.shields.io/badge/Commits-214_Commits-3DDC84?style=for-the-badge&logo=git&logoColor=white)
 <!-- PROFILE_OVERVIEW:END -->
 
 ![Série de contributions](https://streak-stats.demolab.com?user=Coco921609&theme=tokyonight&hide_border=true)
@@ -58,7 +58,7 @@
 _Liste générée automatiquement à partir de tes dépôts publics._
 
 - **[france](https://github.com/Coco921609/france)** — Redécouvrez la France, un secret à la fois  
-  - Langage principal : Dart · Dernier push : 2026-12-16
+  - Langage principal : Dart · Dernier push : 2026-12-20
 - **[pr-servant](https://github.com/Coco921609/pr-servant)** — application de gestion et d’interaction de la formation des serviteurs.  
   - Langage principal : Dart · Dernier push : 2026-12-05
 - **[Egypte](https://github.com/Coco921609/Egypte)** — Voyagez en Égypte en toute sérénité. Égypte est l'application indispensable pour simplifier votre séjour.  
