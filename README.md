@@ -43,7 +43,7 @@
 ## 🏆 Vue d'ensemble du profil GitHub
 
 <!-- PROFILE_OVERVIEW:START -->
-![Projets Publics](https://img.shields.io/badge/Projets_Publics-7_Projets-0175C2?style=for-the-badge&logo=github&logoColor=white) ![Commits](https://img.shields.io/badge/Commits-254_Commits-3DDC84?style=for-the-badge&logo=git&logoColor=white)
+![Projets Publics](https://img.shields.io/badge/Projets_Publics-7_Projets-0175C2?style=for-the-badge&logo=github&logoColor=white) ![Commits](https://img.shields.io/badge/Commits-256_Commits-3DDC84?style=for-the-badge&logo=git&logoColor=white)
 <!-- PROFILE_OVERVIEW:END -->
 
 ![Série de contributions](https://streak-stats.demolab.com?user=Coco921609&theme=tokyonight&hide_border=true)
