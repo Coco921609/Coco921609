@@ -43,7 +43,7 @@
 ## 🏆 Vue d'ensemble du profil GitHub
 
 <!-- PROFILE_OVERVIEW:START -->
-![Projets Publics](https://img.shields.io/badge/Projets_Publics-7_Projets-0175C2?style=for-the-badge&logo=github&logoColor=white) ![Commits](https://img.shields.io/badge/Commits-417_Commits-3DDC84?style=for-the-badge&logo=git&logoColor=white)
+![Projets Publics](https://img.shields.io/badge/Projets_Publics-7_Projets-0175C2?style=for-the-badge&logo=github&logoColor=white) ![Commits](https://img.shields.io/badge/Commits-442_Commits-3DDC84?style=for-the-badge&logo=git&logoColor=white)
 <!-- PROFILE_OVERVIEW:END -->
 
 ![Série de contributions](https://streak-stats.demolab.com?user=Coco921609&theme=tokyonight&hide_border=true)
@@ -58,7 +58,7 @@
 _Liste générée automatiquement à partir de tes dépôts publics._
 
 - **[france](https://github.com/Coco921609/france)** — Redécouvrez la France, un secret à la fois  
-  - Langage principal : Dart · Dernier push : 2026-12-30
+  - Langage principal : Dart · Dernier push : 2026-12-31
 - **[pr-servant](https://github.com/Coco921609/pr-servant)** — application de gestion et d’interaction de la formation des serviteurs.  
   - Langage principal : Dart · Dernier push : 2026-12-26
 - **[Belgique-Ailleurs](https://github.com/Coco921609/Belgique-Ailleurs)** — Découvrez les endroits naturels de Belgique qui ressemblent à des destinations étrangères. Explorez les déserts, lacs, montagnes, cascades, plages, forêts et paysages insolites.  
