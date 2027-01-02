@@ -28,12 +28,12 @@
 <!-- LANGUAGE_STATS:START -->
 | Langage | Part Moyenne (%) | Progression Visuelle |
 | :--- | :---: | :--- |
-| 🩵 **Dart** | **91.12%** | ![Dart](https://geps.dev/progress/91) |
-| 🩷 **C++** | **3.20%** | ![C++](https://geps.dev/progress/3) |
-| 🟠 **HTML** | **2.69%** | ![HTML](https://geps.dev/progress/3) |
-| 🔴 **CMake** | **2.48%** | ![CMake](https://geps.dev/progress/2) |
-| 🧡 **Swift** | **0.30%** | ![Swift](https://geps.dev/progress/1) |
-| 🔘 **C** | **0.19%** | ![C](https://geps.dev/progress/1) |
+| 🩵 **Dart** | **91.72%** | ![Dart](https://geps.dev/progress/92) |
+| 🩷 **C++** | **3.06%** | ![C++](https://geps.dev/progress/3) |
+| 🔴 **CMake** | **2.37%** | ![CMake](https://geps.dev/progress/2) |
+| 🟠 **HTML** | **2.36%** | ![HTML](https://geps.dev/progress/2) |
+| 🧡 **Swift** | **0.29%** | ![Swift](https://geps.dev/progress/1) |
+| 🔘 **C** | **0.18%** | ![C](https://geps.dev/progress/1) |
 | 🟣 **Kotlin** | **0.02%** | ![Kotlin](https://geps.dev/progress/1) |
 | 🔹 **Objective-C** | **0.00%** | ![Objective-C](https://geps.dev/progress/1) |
 <!-- LANGUAGE_STATS:END -->
@@ -43,7 +43,7 @@
 ## 🏆 Vue d'ensemble du profil GitHub
 
 <!-- PROFILE_OVERVIEW:START -->
-![Projets Publics](https://img.shields.io/badge/Projets_Publics-7_Projets-0175C2?style=for-the-badge&logo=github&logoColor=white) ![Commits](https://img.shields.io/badge/Commits-256_Commits-3DDC84?style=for-the-badge&logo=git&logoColor=white)
+![Projets Publics](https://img.shields.io/badge/Projets_Publics-8_Projets-0175C2?style=for-the-badge&logo=github&logoColor=white) ![Commits](https://img.shields.io/badge/Commits-283_Commits-3DDC84?style=for-the-badge&logo=git&logoColor=white)
 <!-- PROFILE_OVERVIEW:END -->
 
 ![Série de contributions](https://streak-stats.demolab.com?user=Coco921609&theme=tokyonight&hide_border=true)
@@ -57,6 +57,8 @@
 <!-- PROJECTS:START -->
 _Liste générée automatiquement à partir de tes dépôts publics._
 
+- **[eftekad_app](https://github.com/Coco921609/eftekad_app)** — Application mobile pour l'église copte orthodoxe Eftekad.  
+  - Langage principal : Dart · Dernier push : 2027-01-02
 - **[france](https://github.com/Coco921609/france)** — Redécouvrez la France, un secret à la fois  
   - Langage principal : Dart · Dernier push : 2026-12-31
 - **[pr-servant](https://github.com/Coco921609/pr-servant)** — application de gestion et d’interaction de la formation des serviteurs.  
